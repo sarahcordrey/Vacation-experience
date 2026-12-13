@@ -1,0 +1,45 @@
+@charset "UTF-8";
+/* CSS Document */
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, section {
+    margin: 0;
+    padding: 0;
+
+    border: 0;}
+
+/* Set background color for the whole page */
+body {background-color: #f9f9f9;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";}
+
+/* Style the header */
+header {background-color: #95d9e5;
+    color: #62A8CA;
+    text-align: center;
+    padding: 20px;}
+
+/* Style the section */
+section {max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);}
+
+/* Style the headings */
+h1, h2 {color: #e59170;font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif"}
+
+/* Style the paragraphs */
+p {font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;margin-top: 5px;}
+
+/* Style the list */
+ul {list-style: disc;
+    margin-left: 20px;}
+
+img {width: 50%;margin-bottom: 10px;}
+
+li {margin-bottom: 10px;}
+
+
+
